@@ -1,0 +1,10 @@
+User will input (3ages). find the oldest one
+a=int(input("Enter the age:"))
+b=int(input("Enter the age:"))
+c=int(input("Enter the age:"))
+if a>b and a>c:
+  print("Yes A is oldest")
+elif b>a and b>c:
+  print("yes b is oldest")
+else:
+  print("yes c is oldest")
